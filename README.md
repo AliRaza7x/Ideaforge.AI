@@ -106,9 +106,3 @@ graph LR
 
 ## 📄 License
 This project is licensed under the MIT License.
-
-## 🤝 Contributing
-Contributions are welcome! If you have an idea to make IdeaForge even more powerful, feel free to open a PR.
-
----
-Built with ❤️ by the **IdeaForge Team**
